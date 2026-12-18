@@ -1,5 +1,5 @@
 ---
-name: code-structure
+name: coding
 description: Use when coding.
 ---
 
