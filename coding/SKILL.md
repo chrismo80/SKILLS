@@ -7,8 +7,6 @@ description: Use when coding.
 
 Clear file and folder structure keeps code quick to read, extend and change.
 
-1. **A file holds one unit.** Give each function, method, class or module its own file. When a file crosses 1000
-   lines, assume a unit is hidden inside and start looking for what to extract. Split by responsibility, not line count.
+1. **File size:** Keep source files below 500 lines. When a file exceeds this limit, analyze its contents for independent responsibilities, hidden submodules, and cohesive groups of functionality. Extract them into appropriately named files and subdirectories. Do not split code arbitrarily; preserve logical cohesion.
 
-2. **Folders show the hierarchy.** Group similar files in folders and subfolders; never leave a growing directory flat.
-   General units sit high in the tree, detailed ones deeper, in the deepest folder that still describes them.
+2. **Directory structure:** Organize files into meaningful subdirectories based on functionality or responsibility. Avoid large flat directories. When existing directories accumulate unrelated modules, identify their natural boundaries and reorganize them into a clear hierarchy.
