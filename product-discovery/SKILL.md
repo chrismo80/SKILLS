@@ -60,7 +60,7 @@ technically implemented.
 
 ## Deliverable
 
-Create `PRODUCT_DESCRIPTION.md` in the user's working context.
+Create `.work/PRODUCT.md` in the user's working context.
 
 Write it as a standalone, technology-independent description for a
 coding agent who may never see the original software. Explain the
